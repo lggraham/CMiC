@@ -1,0 +1,41 @@
+"When encountering errors with budget or bid item uploads in CMiC, there are several troubleshooting steps you can follow to resolve the issues.
+
+File Format and Data Validation
+The most common cause of upload errors is improper file formatting. Ensure your import file (.csv) meets these requirements: 
+
+Document values must be in 'text' format to copy and paste properly into CMiC without triggering errors
+Leading zeroes must be present (the Company column should show ""002"" not just ""2"")
+All required fields in the template must be completed
+Upload Process and Error Handling
+When uploading your budget through bid items, follow this systematic approach: 
+
+Navigate to Field tab > Project Setup > Bid Items
+Prepare your Budget Import file using the template (click the Excel Icon at the bottom of the screen to download the template)
+Import by clicking Import > Choose File > Upload
+Review the validation - The system will display any lines with errors
+Address errors immediately - If unexpected errors appear, fix them in your .csv file and re-import before proceeding
+Error Resolution Strategy
+If you encounter errors during the import process: 
+
+Carefully review the Import Validation screen for specific error details
+Use the ""Show Lines with Errors Only"" checkbox to focus on problematic entries
+Fix identified issues in your .csv file
+Re-import the corrected file
+Only proceed when no unexpected errors are present
+Prerequisites to Verify
+Before attempting any upload, confirm these requirements are met: 
+
+You have appropriate CMiC access and security role assigned
+Project and control jobs have been properly created
+The cost codes/budgets you're importing haven't been set up previously
+The correct project is selected in the top left of the Field tab
+Final Steps After Error Resolution
+Once all errors are resolved: 
+
+Uncheck ""Show Lines with Errors Only"" to view all imported data
+Review and update the Import Validation screen as needed
+Click Accept to proceed with the import
+Select the rows to include in the budget update by checking the appropriate boxes
+Click Update Budget and configure any default settings
+Save your changes
+To see the bid item upload process demonstrated step-by-step, you can watch the CMiC Process Ed - Foundations video, which shows how the bid item upload template works and how Regional Finance uploads budgets into CMiC. "

@@ -1,0 +1,31 @@
+"When encountering errors with your budget or bid item upload in CMiC, there are several troubleshooting steps to resolve the issues.
+
+File Format and Data Validation
+The most common cause of upload errors relates to improper file formatting. Ensure your import file (.csv) meets these requirements: 
+
+Text Format: All document values must be in 'text' format so they can be copied and pasted properly into CMiC without triggering errors 
+Leading Zeroes: Make sure leading zeroes are present (the Company column should show ""002"" not just ""2"") 
+Template Usage: Use the official import template by clicking the Excel icon at the bottom of the Bid Items screen to get the correct format 
+Upload Process and Error Handling
+Follow this systematic approach when uploading your budget file: 
+
+Navigate to Field tab > Project Setup > Bid Items
+Click Import, then Choose File to select your .csv file
+Click Upload, then Proceed if applicable
+Critical Step: If any lines show unexpected errors, fix them in the .csv file and re-import before proceeding 
+Review the Import Validation screen carefully and update as needed
+Use the ""Show Lines with Errors Only"" checkbox to focus on problematic entries 
+Prerequisites to Verify
+Before attempting the upload, confirm these requirements are met: 
+
+Users must have access to CMiC with appropriate security roles
+Project and control jobs must have been created (including self-perform sub jobs if applicable)
+Cost codes/budgets being imported should not have been set up previously using this method 
+Alternative Methods
+If upload errors persist, consider using alternative cost code assignment methods: 
+
+Add Cost Codes: For adding a small number of cost codes manually
+Insert/Insert Multiple: Another way to add cost codes individually
+Cost Code Templates: Though this is typically handled by Regional Finance during initial job setup 
+To see the bid item upload process in action, you can watch the CMiC Process Ed - Foundations video 
+which demonstrates the bid item upload template workflow and shows how Regional Finance collaborates with Operations to review and upload budgets into CMiC."

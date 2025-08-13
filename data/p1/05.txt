@@ -1,0 +1,40 @@
+"When your budget or bid item upload is giving you errors in CMiC, there are several troubleshooting steps you can take to resolve the issues.
+
+File Format and Data Preparation
+Start by checking your import file (.csv) format and data preparation. 
+Ensure document values are in 'text' format so they can be copied and pasted properly into CMiC without triggering errors. Make sure leading zeroes are present - for example, the Company column should show ""002"" rather than just ""2"". Verify that all required fields in the template are completed.
+
+Proper Import Process
+Navigate to Field tab > Project Setup > Bid Items and follow the correct import sequence: 
+
+Download Template: Click the Excel icon at the bottom of the screen to get the import template
+Prepare File: Fill out the template and save it as a .csv file
+Import: Click Import, then Choose File to select your .csv file
+Upload: Click Upload, then Proceed if applicable
+Error Handling During Upload
+When you encounter errors during the upload process: 
+
+If any lines have unexpected errors, fix them in the .csv file and re-import
+Review the Import Validation screen and update as needed
+Use the ""Show Lines with Errors Only"" checkbox to focus on problematic entries
+To see all imported data, uncheck this box once errors are resolved
+Validation and Final Steps
+After addressing the errors: 
+
+Thoroughly review the Import Validation screen
+Click Accept once all errors are resolved
+Review the imported data before proceeding
+Select rows to include in the budget update by checking the appropriate boxes
+Click Update Budget and adjust default settings as needed
+Click Proceed, then Save
+Prerequisites to Verify
+Before importing, ensure these requirements are met: 
+
+You have appropriate CMiC access and security role
+Project and control jobs have been created
+Cost codes/budgets being imported haven't been set up previously
+Additional Support
+The bid item upload process is part of a collaborative workflow between Operations and Regional Finance. 
+If you continue experiencing issues after following these troubleshooting steps, consider reaching out to Regional Finance for assistance with template review and additional troubleshooting support.
+
+To see the bid item upload process demonstrated, you can watch the CMiC Process Ed - Foundations video, which shows the overall budget setup workflow and bid item upload template usage. "

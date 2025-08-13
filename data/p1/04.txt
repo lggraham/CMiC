@@ -1,0 +1,37 @@
+"When your budget or bid item upload is giving you errors in CMiC, there are several troubleshooting steps you can take to resolve the issues.
+
+File Format and Data Validation
+The most common cause of upload errors is improper file formatting. Ensure your import file (.csv) meets these requirements: 
+
+Document values must be in 'text' format so they can be copied and pasted properly into CMiC
+Leading zeroes must be present (the Company column should show ""002"" not just ""2"")
+All required fields in the template must be completed
+Upload Process and Error Resolution
+When uploading your budget through bid items, follow this process: 
+
+Navigate to Field tab > Project Setup > Bid Items
+Prepare your Budget Import file (.csv) using the template (click the Excel Icon at the bottom to get a copy)
+Click Import, then Choose File to select your .csv file
+Click Upload and Proceed if applicable
+If you encounter errors during the upload: 
+
+Fix validation errors - If any lines have unexpected errors, correct them in the .csv file and re-import
+Review all data - Uncheck the ""Show Lines with Errors Only"" checkbox to see all imported data
+Use validation screen - Review the Import Validation screen and update as needed
+Prerequisites to Verify
+Before attempting the upload, confirm these requirements are met: 
+
+You have appropriate CMiC access and security role
+Project and control jobs have been created
+Cost codes/budgets being imported haven't been set up previously
+The correct project is selected at the top left of the Field tab
+Completing the Upload
+Once errors are resolved: 
+
+Click Accept on the validation screen
+Select rows to include in the budget update by checking the boxes
+Click Update Budget and adjust default settings as needed
+Click Proceed and Save
+Video Resources
+To see the bid item upload process in action, you can watch the CMiC Process Ed - Foundations video 
+which demonstrates the bid item upload template workflow and shows how Regional Finance uploads budgets into CMiC."
